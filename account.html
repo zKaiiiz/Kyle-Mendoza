@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Create your Aetheria account and begin your adventure.">
+  <title>Create Account — Aetheria</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="account.css">
+</head>
+<body>
+  <main class="account-page">
+    <a class="back-button" href="index.html" aria-label="Back to Aetheria home">← Back to Home</a>
+
+    <section class="account-card" aria-labelledby="account-title">
+      <div class="account-intro">
+        <a class="brand" href="index.html" aria-label="Aetheria home">
+          <span class="brand-mark" aria-hidden="true">
+            <svg viewBox="0 0 44 44">
+              <path d="M22 2 39 12v20L22 42 5 32V12L22 2Z"/>
+              <path d="m22 10 9 19h-5l-2-5h-6l-2 5h-5l11-19Zm0 8-2 4h4l-2-4Z"/>
+            </svg>
+          </span>
+          <span>AETHERIA</span>
+        </a>
+        <p class="eyebrow"><span></span> Your legend begins</p>
+        <h1 id="account-title">CREATE YOUR<br><em>ACCOUNT</em></h1>
+        <p>Enter the realm, gather your allies, and forge a hero whose story will be remembered.</p>
+      </div>
+
+      <form class="account-form" action="#" method="post">
+        <div class="form-heading">
+          <h2>Join Aetheria</h2>
+          <p>Already a hero? <a href="#login">Log in</a></p>
+        </div>
+
+        <label for="hero-name">Hero name</label>
+        <input id="hero-name" name="hero-name" type="text" placeholder="Choose your hero name" autocomplete="username" required>
+
+        <label for="email">Email address</label>
+        <input id="email" name="email" type="email" placeholder="you@example.com" autocomplete="email" required>
+
+        <label for="password">Password</label>
+        <input id="password" name="password" type="password" placeholder="Create a secure password" autocomplete="new-password" minlength="8" required>
+
+        <label class="terms">
+          <input name="terms" type="checkbox" required>
+          <span>I am at least 13 years old and agree to the Terms of Adventure.</span>
+        </label>
+
+        <button class="create-button" type="submit">Create my account <span aria-hidden="true">→</span></button>
+        <p class="form-note">Your account will be ready for your first adventure.</p>
+      </form>
+    </section>
+  </main>
+</body>
+</html>

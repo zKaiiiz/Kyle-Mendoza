@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Aetheria is a cinematic MMORPG where legends are forged in a living fantasy world.">
+  <title>Aetheria — Forge Your Legend</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="#home" aria-label="Aetheria home">
+      <span class="brand-mark" aria-hidden="true">
+        <svg viewBox="0 0 44 44" role="img">
+          <path d="M22 2 39 12v20L22 42 5 32V12L22 2Z"/>
+          <path d="m22 10 9 19h-5l-2-5h-6l-2 5h-5l11-19Zm0 8-2 4h4l-2-4Z"/>
+        </svg>
+      </span>
+      <span>AETHERIA</span>
+    </a>
+
+    <nav class="main-nav" aria-label="Main navigation">
+      <a class="active" href="#home">Home</a>
+      <a href="#world">World</a>
+      <a href="#classes">Classes</a>
+      <a href="#community">Community</a>
+    </nav>
+
+    <div class="account-actions" aria-label="Account actions">
+      <a class="account-button account-button-secondary" href="account.html">Sign Up</a>
+      <a class="account-button account-button-secondary" href="account.html">Log In</a>
+      <a class="account-button account-button-primary" href="account.html">Create Account <span aria-hidden="true">→</span></a>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-overlay"></div>
+      <div class="hero-orb orb-one"></div>
+      <div class="hero-orb orb-two"></div>
+
+      <div class="hero-content">
+        <p class="eyebrow"><span></span> A new age begins</p>
+        <h1>FORGE YOUR<br><em>LEGEND</em></h1>
+        <p class="hero-copy">Enter a vast living world of ancient magic, forgotten realms, and endless adventure. Your story begins now.</p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="#join">Begin your journey <span aria-hidden="true">→</span></a>
+          <a class="button button-ghost" href="#world">
+            <span class="play-icon" aria-hidden="true">▶</span>
+            Explore the world
+          </a>
+        </div>
+      </div>
+
+      <div class="hero-stats" aria-label="Game statistics">
+        <div><strong>1M+</strong><span>Heroes worldwide</span></div>
+        <div><strong>120+</strong><span>Epic realms</span></div>
+        <div><strong>24/7</strong><span>Living adventures</span></div>
+      </div>
+
+      <a class="scroll-cue" href="#world" aria-label="Scroll to the world section">
+        <span>Scroll to discover</span>
+        <span class="scroll-line"></span>
+      </a>
+    </section>
+
+    <section class="world-section" id="world">
+      <div class="section-heading">
+        <p class="eyebrow"><span></span> Explore an endless world</p>
+        <h2>A REALM WITHOUT<br><em>LIMITS</em></h2>
+        <p>From sunken kingdoms to skies above the clouds, every path hides a story waiting to be written.</p>
+      </div>
+
+      <div class="realm-grid">
+        <article class="realm-card realm-card-large">
+          <div class="realm-art realm-art-forest">
+            <span class="realm-number">01</span>
+          </div>
+          <div class="realm-info">
+            <p>Ancient wilderness</p>
+            <h3>The Elderwood</h3>
+            <span>Where the oldest magic still breathes.</span>
+          </div>
+        </article>
+
+        <article class="realm-card">
+          <div class="realm-art realm-art-mountain">
+            <span class="realm-number">02</span>
+          </div>
+          <div class="realm-info">
+            <p>Frozen frontier</p>
+            <h3>Frostspire Peaks</h3>
+            <span>Climb beyond the edge of the known world.</span>
+          </div>
+        </article>
+
+        <article class="realm-card">
+          <div class="realm-art realm-art-city">
+            <span class="realm-number">03</span>
+          </div>
+          <div class="realm-info">
+            <p>Kingdom of light</p>
+            <h3>Celestia</h3>
+            <span>A city where every stone holds a secret.</span>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="classes-section" id="classes">
+      <div class="classes-copy">
+        <p class="eyebrow"><span></span> Choose your path</p>
+        <h2>EVERY HERO<br><em>IS UNIQUE</em></h2>
+        <p>Master a legendary discipline and shape your playstyle. Switch paths, discover hidden talents, and become the hero only you can be.</p>
+        <a class="text-link" href="#join">Discover all classes <span aria-hidden="true">→</span></a>
+      </div>
+
+      <div class="class-list">
+        <article class="class-item selected" role="button" tabindex="0" aria-haspopup="dialog" aria-controls="aether-knight-preview" data-preview="aether-knight-preview">
+          <div class="class-top">
+            <span class="class-icon">✦</span>
+            <div>
+              <p class="class-role">Guardian · Vanguard</p>
+              <h3>Aether Knight</h3>
+            </div>
+            <span class="class-arrow">→</span>
+          </div>
+          <p class="class-description">A steadfast frontline hero who protects allies and controls the battlefield.</p>
+          <div class="class-characteristics">
+            <div class="characteristic"><span>Defense</span><div class="meter"><i style="--value: 92%"></i></div><strong>92</strong></div>
+            <div class="characteristic"><span>Damage</span><div class="meter"><i style="--value: 68%"></i></div><strong>68</strong></div>
+            <div class="characteristic"><span>Mobility</span><div class="meter"><i style="--value: 48%"></i></div><strong>48</strong></div>
+          </div>
+        </article>
+
+        <article class="class-item" role="button" tabindex="0" aria-haspopup="dialog" aria-controls="shadow-weaver-preview" data-preview="shadow-weaver-preview">
+          <div class="class-top">
+            <span class="class-icon">♠</span>
+            <div>
+              <p class="class-role">Assassin · Trickster</p>
+              <h3>Shadow Weaver</h3>
+            </div>
+            <span class="class-arrow">→</span>
+          </div>
+          <p class="class-description">A swift hunter who strikes from darkness and escapes before enemies can react.</p>
+          <div class="class-characteristics">
+            <div class="characteristic"><span>Defense</span><div class="meter"><i style="--value: 42%"></i></div><strong>42</strong></div>
+            <div class="characteristic"><span>Damage</span><div class="meter"><i style="--value: 96%"></i></div><strong>96</strong></div>
+            <div class="characteristic"><span>Mobility</span><div class="meter"><i style="--value: 94%"></i></div><strong>94</strong></div>
+          </div>
+        </article>
+
+        <article class="class-item" role="button" tabindex="0" aria-haspopup="dialog" aria-controls="stormcaller-preview" data-preview="stormcaller-preview">
+          <div class="class-top">
+            <span class="class-icon">◉</span>
+            <div>
+              <p class="class-role">Mage · Elementalist</p>
+              <h3>Stormcaller</h3>
+            </div>
+            <span class="class-arrow">→</span>
+          </div>
+          <p class="class-description">A master of elemental magic who overwhelms groups with ranged area attacks.</p>
+          <div class="class-characteristics">
+            <div class="characteristic"><span>Defense</span><div class="meter"><i style="--value: 54%"></i></div><strong>54</strong></div>
+            <div class="characteristic"><span>Damage</span><div class="meter"><i style="--value: 88%"></i></div><strong>88</strong></div>
+            <div class="characteristic"><span>Mobility</span><div class="meter"><i style="--value: 62%"></i></div><strong>62</strong></div>
+          </div>
+        </article>
+      </div>
+
+      <div class="class-preview" id="aether-knight-preview" role="dialog" aria-modal="true" aria-label="Aether Knight artwork" hidden>
+        <div class="preview-backdrop" data-close-preview></div>
+        <div class="preview-content">
+          <button class="preview-close" type="button" aria-label="Close Aether Knight preview" data-close-preview>×</button>
+          <img src="assets/aether-knight.png" alt="Aether Knight wielding a glowing blade">
+          <div class="preview-caption">
+            <p>Selected class</p>
+            <h3>Aether Knight</h3>
+            <span>Guardian · Vanguard</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="class-preview" id="shadow-weaver-preview" role="dialog" aria-modal="true" aria-label="Shadow Weaver artwork" hidden>
+        <div class="preview-backdrop" data-close-preview></div>
+        <div class="preview-content">
+          <button class="preview-close" type="button" aria-label="Close Shadow Weaver preview" data-close-preview>×</button>
+          <img src="assets/shadow-weaver.png" alt="Shadow Weaver in dark armor holding a great sword">
+          <div class="preview-caption">
+            <p>Selected class</p>
+            <h3>Shadow Weaver</h3>
+            <span>Assassin · Trickster</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="class-preview" id="stormcaller-preview" role="dialog" aria-modal="true" aria-label="Stormcaller artwork" hidden>
+        <div class="preview-backdrop" data-close-preview></div>
+        <div class="preview-content">
+          <button class="preview-close" type="button" aria-label="Close Stormcaller preview" data-close-preview>×</button>
+          <img src="assets/stormcaller.png" alt="Stormcaller armored hero surrounded by lightning">
+          <div class="preview-caption">
+            <p>Selected class</p>
+            <h3>Stormcaller</h3>
+            <span>Mage · Elementalist</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="community-section" id="community">
+      <p class="eyebrow"><span></span> Your legend awaits</p>
+      <h2>THE WORLD IS<br><em>CALLING</em></h2>
+      <p>Gather your allies. Challenge the impossible. Become part of a living story shared by millions.</p>
+      <a class="button button-primary" href="account.html">Create your hero <span aria-hidden="true">→</span></a>
+    </section>
+
+    <section class="join-section" id="join">
+      <div>
+        <p class="eyebrow"><span></span> Adventure starts here</p>
+        <h2>JOIN AETHERIA</h2>
+      </div>
+      <a class="button button-primary" href="account.html">Play for free <span aria-hidden="true">→</span></a>
+    </section>
+  </main>
+
+  <footer>
+    <a class="brand" href="#home">
+      <span class="brand-mark" aria-hidden="true">
+        <svg viewBox="0 0 44 44">
+          <path d="M22 2 39 12v20L22 42 5 32V12L22 2Z"/>
+          <path d="m22 10 9 19h-5l-2-5h-6l-2 5h-5l11-19Zm0 8-2 4h4l-2-4Z"/>
+        </svg>
+      </span>
+      <span>AETHERIA</span>
+    </a>
+    <p>© 2026 Aetheria. A world made for heroes.</p>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>
